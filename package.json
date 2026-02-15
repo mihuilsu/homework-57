@@ -1,0 +1,22 @@
+{
+  "name": "nodejs-http-server",
+  "version": "1.0.0",
+  "description": "A basic HTTP server built with Node.js built-in modules for handling GET and POST requests",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "http",
+    "server",
+    "nodejs",
+    "express-alternative",
+    "basic-server"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
